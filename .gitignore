@@ -8,6 +8,8 @@
 /[Mm]emoryCaptures/
 /[Rr]ecordings/
 /Assets/Captures/
+/AgentScripts/video_frames*/
+/AgentScripts/*.mp4
 *.csproj
 *.unityproj
 *.sln
